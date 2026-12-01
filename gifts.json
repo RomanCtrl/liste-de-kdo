@@ -53,6 +53,20 @@
           "url": "https://myhobby.place/en/10270-lord-terminos.html"
         }
       ]
+    },
+    {
+      "game": "Atelier peinture",
+      "faction": "Frontier Wargaming",
+      "gifts": [
+        {
+          "name": "The Hobby Deck",
+          "price": 140.00,
+          "priceFrom": true,
+          "note": "À configurer : version droitier, Half Tray à gauche, Tube Tray à droite. La lampe LED est en option : avec ou sans, selon votre budget (140 € sans, 167,50 € avec).",
+          "image": "https://frontierwargaming.com/wp-content/uploads/2024/11/DSF2982-copy.jpg",
+          "url": "https://frontierwargaming.com/product/hobby-deck/"
+        }
+      ]
     }
   ]
 }

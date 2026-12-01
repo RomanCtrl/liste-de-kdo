@@ -79,8 +79,11 @@
 
         var body = el("div", "card__body");
         body.appendChild(el("p", "card__name", g.name));
+        if (g.note) body.appendChild(el("p", "card__note", g.note));
         var foot = el("div", "card__foot");
-        foot.appendChild(el("span", "price", euro.format(g.price)));
+        var price = el("span", "price", euro.format(g.price));
+        if (g.priceFrom) price.insertBefore(el("small", "price__from", "à partir de "), price.firstChild);
+        foot.appendChild(price);
         var cta = el("span", "cta", "Voir le produit ");
         cta.appendChild(el("span", "cta__arrow", "→"));
         foot.appendChild(cta);
